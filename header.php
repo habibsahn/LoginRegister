@@ -17,33 +17,18 @@
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
               <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
                 <li class="nav-item">
-                  <a class="nav-link active" aria-current="page" href="#">Anasayfa</a>
+                  <a class="nav-link active" aria-current="page" href="index.php">Anasayfa</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="#">İletişim</a>
+                  <a class="nav-link" href="contact.php">İletişim</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="#">Kayıt Ol</a>
+                  <a class="nav-link" href="signup.php">Kayıt Ol</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="#">Giriş Yap</a>
+                  <a class="nav-link" href="login.php">Giriş Yap</a>
                 </li>
               </ul>
             </div>
         </div>
     </nav>
-
-    <section class="flex-grow-1">
-        <div class="container mt-5">
-            <p>Burası Ana Sayfa Açıklama</p>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container mb-3">
-            <p class="text-center">Telif Hakkı &copy; 2026</p>
-        </div>
-    </footer>
-    
-</body>
-</html>
