@@ -1,3 +1,7 @@
+<?php
+session_start();
+?>
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -22,12 +26,16 @@
                 <li class="nav-item">
                   <a class="nav-link" href="contact.php">İletişim</a>
                 </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="signup.php">Kayıt Ol</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="login.php">Giriş Yap</a>
-                </li>
+                <?php
+                if (isset($_SESSION["useruid"])) {
+                    echo '<li class="nav-item"><a class="nav-link" href="profile.php">Profil</a></li>';
+                    echo '<li class="nav-item"><a class="nav-link" href="/includes/logout.inc.php">Çıkış Yap</a></li>';
+                }
+                else {
+                   echo '<li class="nav-item"><a class="nav-link" href="signup.php">Kayıt Ol</a></li>';
+                   echo '<li class="nav-item"><a class="nav-link" href="login.php">Giriş Yap</a></li>';
+                }
+                ?>
               </ul>
             </div>
         </div>

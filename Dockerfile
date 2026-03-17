@@ -4,7 +4,7 @@ RUN apt-get update && apt-get install -y \
     git \
     unzip \
     libzip-dev \
-    && docker-php-ext-install zip pdo pdo_mysql
+    && docker-php-ext-install zip mysqli pdo pdo_mysql
 
 # Composer'ı resmi imajdan kopyala
 COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
